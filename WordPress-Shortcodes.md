@@ -1,1 +1,1 @@
-`[shortcode-goes-here]` — A description of what the shortcode is/was used for.
+**YouTube** — `[youtube=http://www.youtube.com/watch?v=yxK9Cb-TSGM&w=600]`
